@@ -156,14 +156,12 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp RSHFT &kp RSHFT &kp RSHFT>;
-            label = "CENTER_WINDOW";
         };
 
         syusyuk: syusyuk {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp T &kp B &kp T &kp B &kp R>;
-            label = "SYUSYUK";
         };
     };
 
