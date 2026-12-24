@@ -132,24 +132,24 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp B &kp L &kp A &kp C &kp K &kp E &kp A &kp G &kp L &kp E &kp N1 &kp N0 &kp AT &kp I &kp C &kp L &kp O &kp U &kp D &kp DOT &kp C &kp O &kp M>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
 
         my_alias: my_alias {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp LS(U) &kp N &kp LS(E) &kp M &kp O &kp T &kp I &kp O &kp N &kp E &kp LS(D)>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
 
-        youtube_speed_down: youtube_normal {
+        syusyuk: syusyuk {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp I &kp LT &kp LT &kp LT &kp LT &kp ESC>;
-        };
-
-        youtube_speed_up: youtube_double {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp I &kp GT &kp GT &kp GT &kp GT &kp ESC>;
+            bindings = <&kp T &kp B &kp T &kp B &kp R>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
 
         center_window: center_window {
@@ -158,10 +158,20 @@
             bindings = <&kp RSHFT &kp RSHFT &kp RSHFT>;
         };
 
-        syusyuk: syusyuk {
+        youtube_speed_down: youtube_normal {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp B &kp T &kp B &kp R>;
+            bindings = <&kp I &kp LT &kp LT &kp LT &kp LT &kp ESC>;
+            wait-ms = <1>;
+            tap-ms = <1>;
+        };
+
+        youtube_speed_up: youtube_double {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp I &kp GT &kp GT &kp GT &kp GT &kp ESC>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
     };
 
